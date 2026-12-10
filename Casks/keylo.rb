@@ -1,7 +1,7 @@
 # Updated by Keylo's release workflow (tulde23/keylo, .github/workflows/release.yml) on every release.
 cask "keylo" do
-  version "2.5.113"
-  sha256 "3662727ddaf6c9de22b08c3010199028ad201830249ce9d9800c5c02287b63af"
+  version "2.5.114"
+  sha256 "7f6118d9060a7c54314aea97eefcd2342efbf5ec8ce04ea0e23f9761e5a982ab"
 
   url "https://github.com/tulde23/keylo/releases/download/v#{version}/keylo-#{version}-macos-arm64.zip"
   name "Keylo"
