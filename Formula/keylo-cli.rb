@@ -8,8 +8,8 @@ class KeyloCli < Formula
   desc "Keylo's command line: your secrets for scripts, servers and CI"
   homepage "https://keylo.dev"
   url "https://github.com/tulde23/keylo/releases/download/v#{version}/keylo-cli-#{version}-macos-arm64.tar.gz"
-  version "2.5.119"
-  sha256 "a6dc2233d7f9a13747ca1333049638ef9ba87f126e1fa60550ab3675da3256ad"
+  version "2.5.120"
+  sha256 "0f6b3af99c237e6d0e95aacca739fe2373c516ffcbaf59858dca14f93bb7f328"
 
   livecheck do
     url :stable
